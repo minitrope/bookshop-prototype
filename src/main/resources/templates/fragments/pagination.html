@@ -1,0 +1,14 @@
+<div th:fragment="pagination(page)" class="pagination">
+    <a th:if="${page.hasPrevious()}" th:href="@{/books(page=${page.number - 1})}">
+        « Prev
+    </a>
+
+    <span>
+        Page <span th:text="${page.number + 1}"></span>
+        of <span th:text="${page.totalPages}"></span>
+    </span>
+
+    <a th:if="${page.hasNext()}" th:href="@{/books(page=${page.number + 1})}">
+        Next »
+    </a>
+</div>

@@ -1,0 +1,18 @@
+<div th:fragment="sidebar" class="sidebar">
+    <h3>Filter</h3>
+
+    <div class="filter-group">
+        <label>Category</label>
+        <select name="category">
+            <option value="">All</option>
+            <option>Fiction</option>
+            <option>Non-fiction</option>
+        </select>
+    </div>
+
+    <div class="filter-group">
+        <label>Price</label>
+        <input type="number" placeholder="Min">
+        <input type="number" placeholder="Max">
+    </div>
+</div>

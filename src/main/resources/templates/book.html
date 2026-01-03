@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${book.title}">Book Title</title>
+    <link rel="stylesheet" th:href="@{/css/shop.css}">
+</head>
+<body>
+
+<header class="header">
+    <form method="get" action="/books" class="search-bar">
+        <input type="text" name="q" placeholder="Search by title, author, ISBN">
+        <button type="submit">Search</button>
+    </form>
+</header>
+
+<div class="back-to-search">
+    <a th:href="@{/books}" class="back-link">← Back to Book List</a>
+</div>
+
+<div class="container">
+    <main class="content">
+        <div>
+            <img class="book-cover-large" th:src="@{/books/{id}/cover(id=${book.id})}" th:alt="${book.title}">
+        </div>
+    </main>
+
+    <aside class="sidebar-right">
+
+        <div class="book-info-details">
+            <h1 th:text="${book.title}">Book Title</h1>
+
+            <p class="book-category" th:text="${book.category.displayName}">
+                Category
+            </p>
+
+            <div class="book-price">
+                <span class="price-label">Price:</span>
+                <span class="price-amount" th:text="${book.price} + '€'">0.00€</span>
+            </div>
+
+            <div class="book-summary" th:if="${book.summary != null && !book.summary.isEmpty()}">
+                <h3>Summary</h3>
+                <p th:text="${book.summary}">Book summary goes here...</p>
+            </div>
+
+            <div class="book-actions">
+                <button class="btn-primary">Add to cart</button>
+            </div>
+        </div>
+    </aside>
+</div>
+
+<script src="/js/shop.js" defer></script>
+</body>
+</html>

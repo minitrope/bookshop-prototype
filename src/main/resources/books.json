@@ -1,0 +1,602 @@
+[
+  {
+    "title": "The Last Ember",
+    "category": "FICTION",
+    "price": 14.99,
+    "summary": "A dying world’s final city fights to keep hope alive after the sun begins to fade."
+  },
+  {
+    "title": "Midnight in Arles",
+    "category": "FICTION",
+    "price": 12.5,
+    "summary": "A painter uncovers a secret hidden in a small French town after midnight."
+  },
+  {
+    "title": "Echoes of Tomorrow",
+    "category": "FICTION",
+    "price": 16.0,
+    "summary": "A scientist hears voices from futures that may never exist."
+  },
+  {
+    "title": "The Glass Kingdom",
+    "category": "FICTION",
+    "price": 15.99,
+    "summary": "A fragile empire ruled by mirrors begins to crack from within."
+  },
+  {
+    "title": "Beneath the Iron Sea",
+    "category": "FICTION",
+    "price": 13.49,
+    "summary": "Explorers discover an underwater civilization beneath a rusted world."
+  },
+  {
+    "title": "The Clockmaker’s Promise",
+    "category": "FICTION",
+    "price": 11.99,
+    "summary": "A lonely clockmaker builds a device that can rewind regret."
+  },
+  {
+    "title": "Ashes of the North",
+    "category": "FICTION",
+    "price": 17.99,
+    "summary": "Warring clans battle over the last fertile land in a frozen realm."
+  },
+  {
+    "title": "A Quiet Revolution",
+    "category": "FICTION",
+    "price": 10.99,
+    "summary": "A bookstore clerk sparks a rebellion without raising a weapon."
+  },
+  {
+    "title": "The Orchard of Lost Names",
+    "category": "FICTION",
+    "price": 14.5,
+    "summary": "Every tree bears the name of someone who vanished."
+  },
+  {
+    "title": "City of Paper Birds",
+    "category": "FICTION",
+    "price": 13.99,
+    "summary": "A courier uncovers political secrets hidden in origami messages."
+  },
+  {
+    "title": "The Long Way Home",
+    "category": "FICTION",
+    "price": 12.0,
+    "summary": "A soldier crosses continents to return to a family that moved on."
+  },
+  {
+    "title": "Dreams Don’t Bleed",
+    "category": "FICTION",
+    "price": 15.0,
+    "summary": "In a city where dreams are traded, one woman refuses to sell hers."
+  },
+  {
+    "title": "The Silent Lighthouse",
+    "category": "FICTION",
+    "price": 11.49,
+    "summary": "A keeper guards a lighthouse that no longer guides ships."
+  },
+  {
+    "title": "Fire Under Snow",
+    "category": "FICTION",
+    "price": 16.99,
+    "summary": "Forbidden magic resurfaces in a kingdom built on ice."
+  },
+  {
+    "title": "The Fifth Door",
+    "category": "FICTION",
+    "price": 13.25,
+    "summary": "Four doors lead to safety; the fifth leads to truth."
+  },
+  {
+    "title": "Letters from Nowhere",
+    "category": "FICTION",
+    "price": 10.5,
+    "summary": "A man receives letters from a place that doesn’t exist."
+  },
+  {
+    "title": "The Bone Map",
+    "category": "FICTION",
+    "price": 17.5,
+    "summary": "An archaeologist finds a map etched into human remains."
+  },
+  {
+    "title": "The Sun Thief",
+    "category": "FICTION",
+    "price": 14.75,
+    "summary": "A boy steals daylight to save his dying village."
+  },
+  {
+    "title": "Velvet Shadows",
+    "category": "FICTION",
+    "price": 12.99,
+    "summary": "A noir detective hunts a killer in a city of illusions."
+  },
+  {
+    "title": "When Rivers Burn",
+    "category": "FICTION",
+    "price": 15.99,
+    "summary": "Climate collapse forces humanity to choose survival or dignity."
+  },
+  {
+    "title": "The Painted War",
+    "category": "FICTION",
+    "price": 18.0,
+    "summary": "Battles are fought through living murals."
+  },
+  {
+    "title": "Hollow Crown",
+    "category": "FICTION",
+    "price": 16.25,
+    "summary": "A reluctant heir inherits a throne with no power left."
+  },
+  {
+    "title": "The Moon Seller",
+    "category": "FICTION",
+    "price": 11.75,
+    "summary": "A merchant claims he can sell pieces of the moon."
+  },
+  {
+    "title": "Static Hearts",
+    "category": "FICTION",
+    "price": 13.99,
+    "summary": "Love struggles to survive in a world ruled by algorithms."
+  },
+  {
+    "title": "The Wind Remembers",
+    "category": "FICTION",
+    "price": 14.0,
+    "summary": "The wind carries memories of the dead."
+  },
+  {
+    "title": "Red Harbor",
+    "category": "FICTION",
+    "price": 12.49,
+    "summary": "Smugglers control a city where the law no longer reaches."
+  },
+  {
+    "title": "A Thousand Broken Stars",
+    "category": "FICTION",
+    "price": 17.25,
+    "summary": "Refugees flee a galaxy after a cosmic disaster."
+  },
+  {
+    "title": "The Paper Throne",
+    "category": "FICTION",
+    "price": 15.49,
+    "summary": "A kingdom collapses under lies written into law."
+  },
+  {
+    "title": "Salt and Smoke",
+    "category": "FICTION",
+    "price": 13.5,
+    "summary": "Two rivals unite to survive a desert apocalypse."
+  },
+  {
+    "title": "The Unseen Choir",
+    "category": "FICTION",
+    "price": 14.99,
+    "summary": "A deaf girl hears a song no one else can."
+  },
+  {
+    "title": "Night Train to Elsewhere",
+    "category": "FICTION",
+    "price": 11.99,
+    "summary": "Passengers board a train that never stops."
+  },
+  {
+    "title": "The Amber Code",
+    "category": "FICTION",
+    "price": 16.75,
+    "summary": "A genetic secret is locked inside fossilized resin."
+  },
+  {
+    "title": "The Sparrow Pact",
+    "category": "FICTION",
+    "price": 12.75,
+    "summary": "Spies communicate using trained birds."
+  },
+  {
+    "title": "Winter in June",
+    "category": "FICTION",
+    "price": 10.99,
+    "summary": "Seasons collapse after time begins to fracture."
+  },
+  {
+    "title": "The Rusted Halo",
+    "category": "FICTION",
+    "price": 15.99,
+    "summary": "An angel falls into a polluted megacity."
+  },
+  {
+    "title": "Borrowed Skies",
+    "category": "FICTION",
+    "price": 14.25,
+    "summary": "Air is rented, not owned."
+  },
+  {
+    "title": "The Black Orchard",
+    "category": "FICTION",
+    "price": 16.49,
+    "summary": "Fruit grants power at a terrible cost."
+  },
+  {
+    "title": "A City That Sleeps",
+    "category": "FICTION",
+    "price": 13.75,
+    "summary": "The city awakens only one hour per day."
+  },
+  {
+    "title": "The Ninth Witness",
+    "category": "FICTION",
+    "price": 12.99,
+    "summary": "A trial hinges on a witness who may not exist."
+  },
+  {
+    "title": "Glass Bones",
+    "category": "FICTION",
+    "price": 15.25,
+    "summary": "Enhanced humans begin to shatter—literally."
+  },
+  {
+    "title": "The Lantern Keeper",
+    "category": "FICTION",
+    "price": 11.25,
+    "summary": "Light is humanity’s last defense."
+  },
+  {
+    "title": "Ink Over Blood",
+    "category": "FICTION",
+    "price": 14.99,
+    "summary": "Stories replace violence in settling disputes."
+  },
+  {
+    "title": "The Last Harvest",
+    "category": "FICTION",
+    "price": 17.0,
+    "summary": "The final crops determine humanity’s future."
+  },
+  {
+    "title": "The River King",
+    "category": "FICTION",
+    "price": 13.99,
+    "summary": "A ruler controls trade by controlling water."
+  },
+  {
+    "title": "Fragments of Eden",
+    "category": "FICTION",
+    "price": 16.75,
+    "summary": "Earth is rebuilt from genetic archives."
+  },
+  {
+    "title": "The Silver Silence",
+    "category": "FICTION",
+    "price": 12.49,
+    "summary": "Sound is outlawed."
+  },
+  {
+    "title": "A Borrowed Face",
+    "category": "FICTION",
+    "price": 14.5,
+    "summary": "Identities are rented like clothing."
+  },
+  {
+    "title": "The Burning Atlas",
+    "category": "FICTION",
+    "price": 18.25,
+    "summary": "Maps rewrite the world."
+  },
+  {
+    "title": "When the Bells Stop",
+    "category": "FICTION",
+    "price": 11.99,
+    "summary": "Time halts when the bells fall silent."
+  },
+  {
+    "title": "The Final Chapter",
+    "category": "FICTION",
+    "price": 19.99,
+    "summary": "A writer discovers his life follows a book yet to be finished."
+  },
+  {
+    "title": "The Art of Focus",
+    "category": "NON_FICTION",
+    "price": 21.99,
+    "summary": "A practical guide to deep work in a distracted world."
+  },
+  {
+    "title": "Clean Code Explained",
+    "category": "NON_FICTION",
+    "price": 24.5,
+    "summary": "Core software principles explained without jargon."
+  },
+  {
+    "title": "A Brief History of Coffee",
+    "category": "NON_FICTION",
+    "price": 18.99,
+    "summary": "How coffee shaped culture, trade, and politics."
+  },
+  {
+    "title": "Thinking in Systems",
+    "category": "NON_FICTION",
+    "price": 23.0,
+    "summary": "Understanding complex problems through systems thinking."
+  },
+  {
+    "title": "Minimalism for Real Life",
+    "category": "NON_FICTION",
+    "price": 19.5,
+    "summary": "Reducing clutter without sacrificing comfort."
+  },
+  {
+    "title": "The Psychology of Habits",
+    "category": "NON_FICTION",
+    "price": 22.99,
+    "summary": "Why habits form and how to change them."
+  },
+  {
+    "title": "Climate Change: The Facts",
+    "category": "NON_FICTION",
+    "price": 25.99,
+    "summary": "A data-driven overview of global climate science."
+  },
+  {
+    "title": "The Startup Myth",
+    "category": "NON_FICTION",
+    "price": 20.0,
+    "summary": "Why most startups fail and what actually works."
+  },
+  {
+    "title": "Digital Privacy 101",
+    "category": "NON_FICTION",
+    "price": 18.75,
+    "summary": "Protecting personal data in a connected world."
+  },
+  {
+    "title": "History of the Silk Road",
+    "category": "NON_FICTION",
+    "price": 24.99,
+    "summary": "The trade routes that shaped civilizations."
+  },
+  {
+    "title": "Money Made Simple",
+    "category": "NON_FICTION",
+    "price": 21.25,
+    "summary": "Personal finance basics for long-term stability."
+  },
+  {
+    "title": "Design Thinking Basics",
+    "category": "NON_FICTION",
+    "price": 19.99,
+    "summary": "Creative problem solving for any profession."
+  },
+  {
+    "title": "How We Learn",
+    "category": "NON_FICTION",
+    "price": 22.5,
+    "summary": "The science behind memory and learning."
+  },
+  {
+    "title": "The Ethics of AI",
+    "category": "NON_FICTION",
+    "price": 26.99,
+    "summary": "Moral challenges of artificial intelligence."
+  },
+  {
+    "title": "Writing That Works",
+    "category": "NON_FICTION",
+    "price": 18.99,
+    "summary": "Clear communication for professionals."
+  },
+  {
+    "title": "The Science of Sleep",
+    "category": "NON_FICTION",
+    "price": 23.75,
+    "summary": "Why sleep matters more than you think."
+  },
+  {
+    "title": "Leadership Without Authority",
+    "category": "NON_FICTION",
+    "price": 21.99,
+    "summary": "Influence beyond job titles."
+  },
+  {
+    "title": "Urban Planning Explained",
+    "category": "NON_FICTION",
+    "price": 24.0,
+    "summary": "How cities are designed and why it matters."
+  },
+  {
+    "title": "The Economics of Everyday Life",
+    "category": "NON_FICTION",
+    "price": 20.5,
+    "summary": "Economics hidden in daily decisions."
+  },
+  {
+    "title": "Ancient Myths Decoded",
+    "category": "NON_FICTION",
+    "price": 22.99,
+    "summary": "What myths reveal about early societies."
+  },
+  {
+    "title": "Mindful Technology",
+    "category": "NON_FICTION",
+    "price": 19.25,
+    "summary": "Using tech without losing focus."
+  },
+  {
+    "title": "The Language Instinct",
+    "category": "NON_FICTION",
+    "price": 24.99,
+    "summary": "How humans evolved to communicate."
+  },
+  {
+    "title": "Resilient Teams",
+    "category": "NON_FICTION",
+    "price": 21.5,
+    "summary": "Building strong teams under pressure."
+  },
+  {
+    "title": "A Short Guide to Philosophy",
+    "category": "NON_FICTION",
+    "price": 18.99,
+    "summary": "Major philosophical ideas made accessible."
+  },
+  {
+    "title": "The Future of Work",
+    "category": "NON_FICTION",
+    "price": 23.99,
+    "summary": "How automation reshapes careers."
+  },
+  {
+    "title": "Nutrition Without Myths",
+    "category": "NON_FICTION",
+    "price": 22.25,
+    "summary": "Evidence-based nutrition advice."
+  },
+  {
+    "title": "Time Management That Works",
+    "category": "NON_FICTION",
+    "price": 20.99,
+    "summary": "Realistic productivity strategies."
+  },
+  {
+    "title": "Understanding Democracy",
+    "category": "NON_FICTION",
+    "price": 24.5,
+    "summary": "How democratic systems function."
+  },
+  {
+    "title": "The History of Medicine",
+    "category": "NON_FICTION",
+    "price": 26.0,
+    "summary": "From ancient remedies to modern science."
+  },
+  {
+    "title": "Public Speaking for Humans",
+    "category": "NON_FICTION",
+    "price": 19.99,
+    "summary": "Practical tips to speak confidently."
+  },
+  {
+    "title": "Behavioral Economics",
+    "category": "NON_FICTION",
+    "price": 25.75,
+    "summary": "Why people don’t act rationally."
+  },
+  {
+    "title": "Learning Java the Smart Way",
+    "category": "NON_FICTION",
+    "price": 27.99,
+    "summary": "Modern Java concepts for real projects."
+  },
+  {
+    "title": "The Power of Feedback",
+    "category": "NON_FICTION",
+    "price": 18.5,
+    "summary": "Using feedback to improve performance."
+  },
+  {
+    "title": "Sustainable Living Today",
+    "category": "NON_FICTION",
+    "price": 21.99,
+    "summary": "Making eco-friendly choices."
+  },
+  {
+    "title": "The Mathematics of Risk",
+    "category": "NON_FICTION",
+    "price": 24.75,
+    "summary": "How risk is measured and managed."
+  },
+  {
+    "title": "Remote Work Handbook",
+    "category": "NON_FICTION",
+    "price": 20.25,
+    "summary": "Thriving in distributed teams."
+  },
+  {
+    "title": "Cognitive Biases Explained",
+    "category": "NON_FICTION",
+    "price": 22.99,
+    "summary": "Mental shortcuts that shape decisions."
+  },
+  {
+    "title": "The History of Writing",
+    "category": "NON_FICTION",
+    "price": 23.5,
+    "summary": "From cave paintings to digital text."
+  },
+  {
+    "title": "Data Literacy Basics",
+    "category": "NON_FICTION",
+    "price": 21.99,
+    "summary": "Understanding data without being a data scientist."
+  },
+  {
+    "title": "Human-Centered Design",
+    "category": "NON_FICTION",
+    "price": 24.25,
+    "summary": "Designing products around people."
+  },
+  {
+    "title": "The Science of Motivation",
+    "category": "NON_FICTION",
+    "price": 22.5,
+    "summary": "What truly drives human behavior."
+  },
+  {
+    "title": "Cybersecurity for Beginners",
+    "category": "NON_FICTION",
+    "price": 26.99,
+    "summary": "Protecting systems and data."
+  },
+  {
+    "title": "Emotional Intelligence at Work",
+    "category": "NON_FICTION",
+    "price": 20.99,
+    "summary": "Managing emotions professionally."
+  },
+  {
+    "title": "Understanding the Brain",
+    "category": "NON_FICTION",
+    "price": 27.5,
+    "summary": "An introduction to neuroscience."
+  },
+  {
+    "title": "Strategic Thinking",
+    "category": "NON_FICTION",
+    "price": 23.99,
+    "summary": "Planning for long-term success."
+  },
+  {
+    "title": "The History of Capitalism",
+    "category": "NON_FICTION",
+    "price": 25.25,
+    "summary": "Economic systems through time."
+  },
+  {
+    "title": "Creative Problem Solving",
+    "category": "NON_FICTION",
+    "price": 19.99,
+    "summary": "Techniques to break mental blocks."
+  },
+  {
+    "title": "How Laws Are Made",
+    "category": "NON_FICTION",
+    "price": 24.0,
+    "summary": "Inside legislative processes."
+  },
+  {
+    "title": "Decision Making Under Uncertainty",
+    "category": "NON_FICTION",
+    "price": 26.5,
+    "summary": "Making better choices with limited information."
+  },
+  {
+    "title": "Lifelong Learning",
+    "category": "NON_FICTION",
+    "price": 21.75,
+    "summary": "Staying relevant in a changing world."
+  }
+]

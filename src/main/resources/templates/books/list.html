@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout/base}">
+<head>
+    <title>All Books</title>
+</head>
+<body>
+
+    <main layout:fragment="content">
+        <aside th:replace="~{fragments/sidebar :: sidebar}"></aside>
+
+        <section class="content">
+            <div th:replace="~{fragments/sort :: sort}"></div>
+
+            <div class="book-list">
+                <div th:each="book : ${books}"
+                     th:replace="~{fragments/book-card :: bookCard(${book})}">
+                </div>
+            </div>
+
+            <div th:replace="~{fragments/pagination :: pagination(${page})}"></div>
+        </section>
+    </main>
+
+</body>
+</html>

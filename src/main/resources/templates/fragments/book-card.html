@@ -1,0 +1,8 @@
+<div th:fragment="bookCard(book)" class="book-card">
+    <div class="book-info">
+        <h4 th:text="${book.title}">Book Title</h4>
+        <p th:text="${book.author}">Author</p>
+        <p class="price" th:text="${book.price} + ' €'">9.99 €</p>
+    </div>
+    <button>Add to cart</button>
+</div>

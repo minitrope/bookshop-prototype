@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Cart</title>
+  <link rel="stylesheet" th:href="@{/css/shop.css}">
+</head>
+<body>
+
+<header class="header">
+  <h1>Your Shopping Cart</h1>
+</header>
+
+<div class="container">
+
+  <!-- Optional sidebar (keeps layout consistent) -->
+  <aside class="sidebar-left">
+    <h3>Summary</h3>
+
+    <p>
+      Items:
+      <span th:text="${cartItems.getItems().size()}">0</span>
+    </p>
+
+    <p class="price">
+      Total:
+      <strong th:text="${cartTotal} + '€'">0€</strong>
+    </p>
+
+    <a href="/books">
+      ← Continue shopping
+    </a>
+  </aside>
+
+  <!-- Main content -->
+  <main class="content">
+
+    <div class="cart-list">
+
+      <!-- Cart item -->
+      <div class="cart-item" th:each="item : ${cartItems.getItems()}">
+        <img class="book-cover"
+             th:src="@{/books/{id}/cover(id=${item.getBook().getId()})}">
+
+        <div class="cart-item-info">
+          <h2 th:text="${item.getBook().getTitle()}">Book Title</h2>
+          <p class="price" th:text="${item.getBook().getPrice()} + '€'">Price</p>
+
+          <form method="post" action="/cart/update" class="quantity-form">
+            <input type="hidden" name="bookId" th:value="${item.getBook().getId()}">
+            <input type="number"
+                   name="quantity"
+                   min="1"
+                   th:value="${item.getQuantity()}">
+            <button type="submit">Update</button>
+          </form>
+
+          <form method="post" action="/cart/remove">
+            <input type="hidden" name="bookId" th:value="${item.getBook().getId()}">
+            <button class="danger" type="submit">Remove</button>
+          </form>
+        </div>
+
+        <div class="cart-item-total">
+          <strong>0€</strong>
+        </div>
+      </div>
+
+      <!-- Empty cart -->
+      <div th:if="${cartItems.getItems().isEmpty()}" class="no-books">
+        <p>Your cart is empty.</p>
+        <a href="/books">Browse books</a>
+      </div>
+
+    </div>
+
+    <!-- Checkout -->
+    <div th:if="${cartItems.getItems().isEmpty() ==  false}" class="cart-actions">
+      <p class="price">
+        Total: <strong th:text="${cartTotal} + '€'">0€</strong>
+      </p>
+
+      <form method="post" action="/checkout">
+        <button class="primary" type="submit">Proceed to checkout</button>
+      </form>
+    </div>
+
+  </main>
+
+</div>
+
+</body>
+</html>

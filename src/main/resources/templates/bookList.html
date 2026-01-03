@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Shop</title>
+    <link rel="stylesheet" th:href="@{/css/shop.css}">
+</head>
+<body>
+
+<header class="header">
+    <form method="get" action="/books" class="search-bar">
+        <input type="text" name="q" placeholder="Search by title, author, ISBN" th:value="${searchQuery}" data-testid="search-input">
+        <button type="submit" data-testid="search-submit">Search</button>
+    </form>
+</header>
+
+<!-- Sort bar -->
+<div class="sort-bar">
+    <span>Sort by: </span>
+    <select name="sortBy" data-testid="sort-by">
+        <option value="title" th:selected="${sortBy == 'title'}">Title</option>
+        <option value="price" th:selected="${sortBy == 'price'}">Price</option>
+    </select>
+</div>
+
+<div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar-left">
+        <h3>Filters</h3>
+
+        <form id="filter-form" method="get" action="/books">
+            <div class="filter-group">
+                <label>Category</label>
+                <select name="category" data-testid="category-filter">
+                    <option value="">All</option>
+                    <option th:each="cat : ${categories}" 
+                            th:value="${cat}" 
+                            th:text="${cat.displayName}"
+                            th:selected="${cat == category}">Category Name</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Price</label>
+                <input name="minPrice" data-testid="min-price-input" type="number" placeholder="Min" th:value="${minPrice}">
+                <input name="maxPrice" data-testid="max-price-input" type="number" placeholder="Max" th:value="${maxPrice}">
+            </div>
+
+            <input type="hidden" name="sortBy" th:value="${sortBy}">
+            <input type="hidden" name="q" th:value="${searchQuery}">
+
+            <button type="submit" data-testid="filter-submit">Apply filters</button>
+        </form>
+
+    </aside>
+
+    <!-- Main content -->
+    <main class="content">
+        <!-- Book list -->
+        <div class="book-list">
+
+            <!-- Book card -->
+            <div class="book-card" th:each="book : ${books}">
+                <div class="book-info" data-testid="book-item">
+                    <img class="book-cover" th:src="@{/books/{id}/cover(id=${book.id})}">
+                    <h2 data-testid="book-title"><a th:href="@{/books/{id}(id=${book.id})}" th:text="${book.title}">Book Title</a></h2>
+                    <p class="price" th:text="${book.price}+ '€'" data-testid="book-price">Price</p>
+                </div>
+                <form action="/cart" method="post">
+                    <input type="hidden" name="bookId" th:value="${book.id}">
+                    <input type="hidden" name="quantity" value="1">
+                    <button type="submit" data-testid="add-to-cart">Add to cart</button>
+                </form>
+            </div>
+
+            <div th:if="${books.isEmpty()}" class="no-books">
+                <p>No books found. Try changing the filter to broaden your search.</p>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="/js/shop.js" defer></script>
+</body>
+</html>
